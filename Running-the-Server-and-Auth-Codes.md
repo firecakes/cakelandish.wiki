@@ -37,3 +37,7 @@ nohup ./Cakelandish-linux-x86_64 &
 ```
 
 Try closing your terminal and then seeing if your server is still running. Remember to authenticate yourself first!
+
+### Stopping the Server
+If your server is running in the background and you want to stop it, run this command: `ps -waux`. It will list all the processes running on the OS. Find the one in the list where you can see the command you ran, and note the PID (Process ID) number. Then kill it by running `kill -9 <PID>`
+
