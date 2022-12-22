@@ -14,3 +14,4 @@ You must know these things before hosting this project on your own server and us
 - [Searching Posts](https://github.com/firecakes/cakelandish/wiki/Searching-Posts)
 
 ### Self-Hosting your Server
+Learn how to get your own domain and certificates and securely set your server up for posting remotely!
