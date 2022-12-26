@@ -1,5 +1,7 @@
 The layout is an HTML file that gets injected into every post you make. This is not relevant to RSS posts, but if people navigate to your server link from the RSS post it will then be used.
 
+Navigate to this screen by either going to the `/layout.html` URL or being at the main page and clicking on "Edit Post Layout".
+
 ![Screenshot_20221226_140653](https://user-images.githubusercontent.com/33680184/209577279-b09381ed-3942-4a9d-b854-100faaa93ac1.png)
 
 The main things this layout does is make sure your RSS feed is linked in each post, and that they all have a consistent styling of the light blue background. If you edit this file, any existing and new posts will be updated with the new layout.
