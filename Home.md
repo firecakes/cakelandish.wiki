@@ -21,3 +21,8 @@ Learn how to get your own domain and SSL certificate and securely set your serve
 - [Environment Configuration](https://github.com/firecakes/cakelandish/wiki/Environment-Configuration)
 - [Getting Your SSL Certificate](https://github.com/firecakes/cakelandish/wiki/Getting-Your-SSL-Certificate)
 - [Running the Server and Auth Codes](https://github.com/firecakes/cakelandish/wiki/Running-the-Server-and-Auth-Codes)
+
+### Advanced Topics and Nuances
+Read these if you want a deeper understanding of the project and the philosophy behind it. No holding back.
+- [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
+- [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
