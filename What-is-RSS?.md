@@ -6,4 +6,4 @@ Since this technology is so old, there are a surprising number of websites that 
 
 ![feed-icon](https://user-images.githubusercontent.com/33680184/209726241-ef7c0fca-4296-476c-9066-333056ac7c5d.svg)
 
-These feed files should appear inside the `<head>` element on the HTML page, but you could also use an extension to automatically find feeds from a website for you, such as the FeedBro extension for FireFox. Look around for RSS sources! The cakelandish server can read from both RSS and ATOM files, which are both types of feed files that aggregate content.
+These feed files should appear inside the `<head>` element on the HTML page, but you could also use an extension to automatically find feeds from a website for you, such as the Feedbro extension for FireFox. Look around for RSS sources! The cakelandish server can read from both RSS and ATOM files, which are both types of feed files that aggregate content.
