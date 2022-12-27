@@ -26,3 +26,10 @@ Learn how to get your own domain and SSL certificate and securely set your serve
 Read these if you want a deeper understanding of the project and the philosophy behind it. No holding back.
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
+- [Feed Archiving](https://github.com/firecakes/cakelandish/wiki/Feed-Archiving)
+- [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
+- [How is the Server Secure?](https://github.com/firecakes/cakelandish/wiki/How-is-the-Server-Secure%3F)
+- [Changing the Icon in the Browser Tab](https://github.com/firecakes/cakelandish/wiki/Changing-the-Icon-in-the-Browser-Tab)
+- [Uploading More Than Images](https://github.com/firecakes/cakelandish/wiki/Uploading-More-Than-Images)
+- [Exporting and Importing Data](https://github.com/firecakes/cakelandish/wiki/Exporting-and-Importing-Data)
+- [Social Implications of RSS Replying](https://github.com/firecakes/cakelandish/wiki/Social-Implications-of-RSS)
