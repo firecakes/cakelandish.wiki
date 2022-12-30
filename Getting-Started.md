@@ -21,6 +21,6 @@ Database ready
 ## The Server is Running
 Once it's running, open your browser and go to `http://localhost:8000`. You should see the following webpage:
 
-![Screenshot_20221230_085915](https://user-images.githubusercontent.com/33680184/210078125-0521e151-8d4c-45b2-a5ca-2dc734c00c98.png)
+![Screenshot_20221230_090306](https://user-images.githubusercontent.com/33680184/210078481-595c2f7f-0d1f-4945-8bb7-1963c1424533.png)
 
 You're ready to test out the project's features!
