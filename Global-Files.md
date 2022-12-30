@@ -1,0 +1,5 @@
+Sometimes you want to reference images in a post that are site accessible. Technically everything is accessible inside the `static` folder, but you should not need to rely on uploaded files that are in posts which can move around or be deleted. For example, the eye icon on the main page is accessible via `/eye-open.png`. This is where global files come in. To go to the global file manager, click on "Manage Global Files" on the main page or go to `/files.html`.
+
+![Screenshot_20221230_092742](https://user-images.githubusercontent.com/33680184/210080922-aa5d5939-1ac2-4f12-8b93-57be826029e8.png)
+
+It will attempt to smartly render the image, audio or video files you have uploaded, but really any file can be uploaded here. Links are provided for your convenience so that you may copy and paste them elsewhere.
