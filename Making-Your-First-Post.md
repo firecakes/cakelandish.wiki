@@ -1,6 +1,6 @@
 On the main page, click on the "New Post" button to be taken to this webpage:
 
-![Screenshot_20221221_223635](https://user-images.githubusercontent.com/33680184/209050272-07503733-0809-4355-a886-ec80ff3b4cca.png)
+![Screenshot_20221230_090007](https://user-images.githubusercontent.com/33680184/210078210-54403e09-a6dc-457a-84af-cde49ad7349f.png)
 
 ## Basics
 
@@ -12,8 +12,8 @@ The important fields at the bottom left are the title and tags. Rename the title
 
 ## Uploading
 
-You can also upload images. When you upload a file the server generates an `<img>` element for you in the text field that then renders the image. Multiple image selection is supported!!
+You can also upload image, video, and audio files! When you upload a file the server generates the appropriate element for you in the text field that then renders the media. Multiple file selection is supported!!
 
-The server places your content in a temporary folder, and it will smartly redefine your image URLs to be correct once it's properly posted. This process does look at what domain you're using, so be aware that the image linking will break if you decide to move your existing posts to a proper domain name, or if you change your domain name you're using.
+The server places your content in a temporary folder, and it will smartly redefine your file URLs to be correct once it's properly posted. This process does look at what domain you're using, so be aware that the linking will break if you decide to move your existing posts to a proper domain name, or if you change your domain name you're using.
 
-Once you're done, click on "Submit Post" and the server will create a post! But you will not be able to just see your own posts. This is because your server needs to subscribe to your own feed first. Find out how to do that in the next section.
+Once you're done, click on "Submit Post" and the server will create a post!
