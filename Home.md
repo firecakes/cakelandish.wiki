@@ -2,7 +2,7 @@ Welcome to the Cakelandish wiki. Learn everything you need to know here to use t
 
 Content will be ordered by how essential it is to learn to use the project. More nuanced and advanced topics will be covered later.
 
-![Screenshot_20221221_155507](https://user-images.githubusercontent.com/33680184/209001501-96203657-e0d0-486e-b110-c5cf1fea8792.png)
+![Screenshot_20221230_085514](https://user-images.githubusercontent.com/33680184/210077758-df2d2fd2-13ff-4038-9a54-d130c8a2d77b.png)
 
 ### The Essentials
 You must know these things before hosting this project on your own server and using it. 
@@ -26,6 +26,7 @@ Learn how to get your own domain and SSL certificate and securely set your serve
 Read these if you want a deeper understanding of the project and the philosophy behind it. No holding back.
 - [What is RSS?](https://github.com/firecakes/cakelandish/wiki/What-is-RSS%3F)
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
+- [Global Files](https://github.com/firecakes/cakelandish/wiki/Global-Files)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
 - [Feed Archiving](https://github.com/firecakes/cakelandish/wiki/Feed-Archiving)
 - [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
