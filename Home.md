@@ -32,6 +32,5 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
 - [How is the Server Secure?](https://github.com/firecakes/cakelandish/wiki/How-is-the-Server-Secure%3F)
 - [Changing the Icon in the Browser Tab](https://github.com/firecakes/cakelandish/wiki/Changing-the-Icon-in-the-Browser-Tab)
-- [Uploading More Than Images](https://github.com/firecakes/cakelandish/wiki/Uploading-More-Than-Images)
 - [Exporting and Importing Data](https://github.com/firecakes/cakelandish/wiki/Exporting-and-Importing-Data)
 - [Social Implications of RSS](https://github.com/firecakes/cakelandish/wiki/Social-Implications-of-RSS)
