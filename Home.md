@@ -34,3 +34,4 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [Changing the Icon in the Browser Tab](https://github.com/firecakes/cakelandish/wiki/Changing-the-Icon-in-the-Browser-Tab)
 - [Exporting and Importing Data](https://github.com/firecakes/cakelandish/wiki/Exporting-and-Importing-Data)
 - [Social Implications of RSS](https://github.com/firecakes/cakelandish/wiki/Social-Implications-of-RSS)
+- [Hiding Posts](https://github.com/firecakes/cakelandish/wiki/Hiding-Posts)
