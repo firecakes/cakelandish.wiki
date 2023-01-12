@@ -12,9 +12,11 @@ HTTPS_KEY_LOCATION=/etc/letsencrypt/live/mydomain.com/privkey.pem
 
 The server will read your certificate and key files and automatically be setup for HTTPS connections. Port 443 is the default port for HTTPS connections so you will not need to specify the port when you connect through your domain. Now, run the server and point your browser to your domain. If everything is working correctly, you should see the following:
 
-![Screenshot_20221222_124245](https://user-images.githubusercontent.com/33680184/209194571-bc581a1d-8f98-4cba-addd-7ed38f555bfc.png)
+![Screenshot_20230112_005010](https://user-images.githubusercontent.com/33680184/211987939-3305c502-1c45-4096-91b0-b3b0392534d6.png)
 
-If you see this page, congrats! You may be surprised (or relieved) to see that you cannot just start posting content like you could when running locally. This is because now your server is publicly accessible to everyone in the world, and now requires you to authenticate yourself before you can use it. You do not want anybody to also use your server to make posts on your behalf.
+If you see this page, congrats! This is the view a non-authenticated user would see when visiting your site. Any posts are indexed here for viewing and do not require an RSS reader to see.
+
+You may be surprised (or relieved) to see that you cannot just start posting content like you could when running locally. This is because now your server is publicly accessible to everyone in the world, and now requires you to authenticate yourself before you can use it. You do not want anybody to also use your server to make posts on your behalf.
 
 ### Auth Codes
 The server needs proof that you own the server in order to use it. It does this by requiring you to log into the virtual machine and run a special command to generate an auth code.
