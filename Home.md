@@ -2,7 +2,7 @@ Welcome to the Cakelandish wiki. Learn everything you need to know here to use t
 
 Content will be ordered by how essential it is to learn to use the project. More nuanced and advanced topics will be covered later.
 
-![Screenshot_20221230_085514](https://user-images.githubusercontent.com/33680184/210077758-df2d2fd2-13ff-4038-9a54-d130c8a2d77b.png)
+![Screenshot_20230112_004857](https://user-images.githubusercontent.com/33680184/211987758-4f618a88-5f95-4bc6-95f5-2efa9c238e79.png)
 
 ### The Essentials
 You must know these things before hosting this project on your own server and using it. 
@@ -32,6 +32,7 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
 - [How is the Server Secure?](https://github.com/firecakes/cakelandish/wiki/How-is-the-Server-Secure%3F)
 - [Changing the Icon in the Browser Tab](https://github.com/firecakes/cakelandish/wiki/Changing-the-Icon-in-the-Browser-Tab)
-- [Exporting and Importing Data](https://github.com/firecakes/cakelandish/wiki/Exporting-and-Importing-Data)
+- [Admin Page](https://github.com/firecakes/cakelandish/wiki/Admin-Page)
 - [Social Implications of RSS](https://github.com/firecakes/cakelandish/wiki/Social-Implications-of-RSS)
 - [Hiding Posts](https://github.com/firecakes/cakelandish/wiki/Hiding-Posts)
+- [Responsive Layouts](https://github.com/firecakes/cakelandish/wiki/Responsive-Layouts)
