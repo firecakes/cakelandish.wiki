@@ -43,3 +43,5 @@ Try closing your terminal and then seeing if your server is still running. Remem
 ### Stopping the Server
 If your server is running in the background and you want to stop it, run this command: `ps -waux`. It will list all the processes running on the OS. Find the one in the list where you can see the command you ran, and note the PID (Process ID) number. Then kill it by running `kill -9 <PID>`
 
+### Upgrading the Server
+Let's say a new release comes out. How do you keep your current data and pull in the new changes? The easiest way to do this is if you have Git installed, because then you can run `git pull` to receive the new changes from the master branch. For the executable, simply download the new executable for your OS and then replace the old one you had in your directory with the new one. Pulling in the other changes through git covers things like new HTML and front-end JS that the executable does not bundle.
