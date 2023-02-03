@@ -9,3 +9,6 @@ The left side of the post has your title, link to the original post, and your RS
 
 ### Update Interval
 The "Update Interval" field tells your server how often you want that feed to update. Feeds do not pull in the latest changes whenever you check the main page, except for your own feed. The server manages the updates for the browser to help prevent rate limiting or spamming the source URLs for their feeds. You can reduce the update time to as low as 1 minute. If you really want to force an update you can just click on "Save Edits" when selecting a feed and the server will perform a refresh.
+
+### Reordering Feeds
+If you have multiple feeds in your list, you can rearrange the ordering by simply dragging one of the items and dropping them to another position! The space between the feed items will get highlighted as you drag an item over it to indicate that it can be dropped there. Let go of the mouse on a highlighted space to move the feed item there.
