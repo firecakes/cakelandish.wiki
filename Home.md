@@ -36,3 +36,4 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [Social Implications of RSS](https://github.com/firecakes/cakelandish/wiki/Social-Implications-of-RSS)
 - [Hiding Posts](https://github.com/firecakes/cakelandish/wiki/Hiding-Posts)
 - [Responsive Layouts](https://github.com/firecakes/cakelandish/wiki/Responsive-Layouts)
+- [Using the Server Through a Program](https://github.com/firecakes/cakelandish/wiki/Using-the-Server-Through-a-Program)
