@@ -27,6 +27,7 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [What is RSS?](https://github.com/firecakes/cakelandish/wiki/What-is-RSS%3F)
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
 - [Global Files](https://github.com/firecakes/cakelandish/wiki/Global-Files)
+- [Custom Pages](https://github.com/firecakes/cakelandish/wiki/Custom-Pages)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
 - [Feed Archiving](https://github.com/firecakes/cakelandish/wiki/Feed-Archiving)
 - [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
