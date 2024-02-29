@@ -1,0 +1,16 @@
+# The Cakelandish Mascot
+
+![curssor-ref](https://github.com/firecakes/cakelandish/assets/33680184/7e0030b7-acd2-458b-a5b5-d3ed1ea01de0)
+
+Curssor is the mascot for the Cakelandish project, appearing in various locations on the available webpages. His species is a Skiltaire and is of the aquatic variety, with some minor mutations. [Skiltaire](https://web.archive.org/web/20050212075102/https://skiltaire.net/) are an [open species](https://www.youtube.com/watch?v=LH50voVpelg) of Sysable (rest in peace).
+
+## Appearance
+Curssor is an otter-shaped creature with short ears, a wide snout, and webbed paws. He has a dark blue belly whose coloring starts under the neck and ends where the tail starts. His irises are the same color, and his "pupils" can be depicted as either white or black (the white is actually just reflected light but can be artistically used as pupils). The paws and single stripe that starts from his forehead and ends at the tip of the tail is brown. The most standout feature is the two long antennae sprouting out the top of his head, straighter in nature with a single bend, and with a series of tiny barbs facing forward. 
+
+## Skills
+This creature has mutated to adapt better to a lifestyle revolving around the internet and to civilization. Standing at about one meter tall he is shorter than the average of his species. He still retains some of the electric and psionic abilities of his species, that being able to discharge electrical shocks to potential threats, and read and interpret brain waves in life around him. He has adapted to be capable of also interpreting various electromagentic waves in different frequencies. Emitted by various devices made for humans, the structured wave data, which he equates to learning different languages, includes radio broadcasts, cellular data, Wi-Fi, and Bluetooth. You are using an encrypted connection on your devices, right?
+
+While his build and webbed feet allow him to maneuver the waters with ease, his preferred kind of surfing is on the web. When he is in the water however, he can use his powers much like an electric eel can, stunning threats in the water if necessary with electric potential. Communication between other members of his species is still possible, as well as "greying out", which allows him to become invisible to psionic readings.
+
+## Symbolism
+The dominant colors of Curssor is the same set of colors used for the website. The orange on the antennae relates to the orange colors on most RSS icons, and the antennae is also how Curssor sends and receives updates from the web. The brown color on the site signifies an interactable element, and the placement of the color on the feet and ears reflects that as feet and ears are used to interact with the environment. The stripe on the back does not follow that rule but the rule of Skiltaires which is that the colors for the feet and the stripes are the same. The stripe towards the end of the tail makes an arrow shape, referencing a mouse cursor and therefore his name. The two brown rectangular shapes between his eyes reference the similarly shaped buttons on the project webpages.
