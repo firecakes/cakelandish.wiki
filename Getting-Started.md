@@ -4,7 +4,7 @@ Before worrying about hosting and domains and SSL certs you should run the proje
 
 For those who know how to use Git and Deno, you can just clone the project and run the `main.ts` file using Deno with the appropriate permissions:
 ```
-deno run --allow-net --allow-read --allow-write=./ main.ts
+deno run --allow-net --allow-read --allow-write=./ --allow-env main.ts
 ```
 
 For those who don't, [go to the releases page](https://github.com/firecakes/cakelandish/releases) and open the assets folder. Download both the source code (zip) and the Cakelandish executable for whatever operating system you are using (the binaries are large, sorry).
@@ -14,13 +14,14 @@ Once downloaded, unzip the contents out and move your Cakelandish executable fil
 ```
 Starting server
 Initializing database...
-No database.json found in root directory. Initializing new file.
-Database ready
+Database ready. Generating feeds...
+Feeds ready. Synchronizing database with static contents...
+Synchronization complete. Cakelandish ready for use!
 ```
 
 ## The Server is Running
 Once it's running, open your browser and go to `http://localhost:8000`. You should see the following webpage:
 
-![Screenshot_20230112_005412](https://user-images.githubusercontent.com/33680184/211988495-0e1c0b2d-585f-4d2e-9d92-2c0ce0f6cf18.png)
+![Screenshot 2024-03-01 00-49-05](https://github.com/firecakes/cakelandish/assets/33680184/58d75401-cc18-4ffc-9365-9b7ab30a7faf)
 
 You're ready to test out the project's features!
