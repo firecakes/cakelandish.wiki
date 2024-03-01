@@ -26,7 +26,7 @@ Learn how to get your own domain and SSL certificate and securely set your serve
 Read these if you want a deeper understanding of the project and the philosophy behind it. No holding back.
 - [What is RSS?](https://github.com/firecakes/cakelandish/wiki/What-is-RSS%3F)
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
-- [Custom Pages and Files](https://github.com/firecakes/cakelandish/wiki/Custom-Pages)
+- [Custom Pages and Files](https://github.com/firecakes/cakelandish/wiki/Custom-Pages-and-Files)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
 - [Feed Archiving](https://github.com/firecakes/cakelandish/wiki/Feed-Archiving)
 - [Consequences of RSS Feeds](https://github.com/firecakes/cakelandish/wiki/Consequences-of-RSS-Feeds)
