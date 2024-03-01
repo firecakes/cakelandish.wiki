@@ -2,7 +2,7 @@ Let's say you curated a nice list of feeds to subscribe to. Maybe way too many. 
 
 ### The Eye
 
-![Screenshot_20221230_091123](https://user-images.githubusercontent.com/33680184/210079265-b6d347a5-8ad9-49b7-8c49-4d13b334ac47.png)
+![Screenshot 2024-03-01 01-07-29](https://github.com/firecakes/cakelandish/assets/33680184/033a5476-c4c3-4c3a-b4e7-0a761b7f77f8)
 
 Each feed in your list has an eye icon next to it. Click on the eye for a feed and only posts from that feed will show. This is how you can focus on a specific feed. If you want to show all content again, click on the eye you just clicked on.
 
