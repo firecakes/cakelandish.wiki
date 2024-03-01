@@ -1,4 +1,4 @@
-If you use Porkbun you can get the SSL certificate and key for free from there. I don't believe automatic renewal will work unless you use their website hosting srevice. Regardless, let's assume you need to get a certificate and key from scratch. This is where [certbot](https://certbot.eff.org/) comes in.
+If you use Porkbun you can get the SSL certificate and key for free from there. I don't believe automatic renewal will work unless you use their website hosting service. Regardless, let's assume you need to get a certificate and key from scratch. This is where [certbot](https://certbot.eff.org/) comes in.
 
 ### Certificate Authority
 Domain registrars get you a domain, and service providers rent out virtual machines to you. SSL certificates come from another entity: certificate authorities. To put it simply, they are in charge of making sure that people own the domains that they say they own. 
