@@ -12,5 +12,5 @@ So what happens if the archived feed reaches its post limit? A new post comes in
 ### Getting Archived Posts
 If an RSS feed supports the RSS spec of archived feeds, cakelandish will detect it and indicate that there is additional content to download, next to the feed list on the left (It looks like the RSS icon but with a down arrow branching off the dot). Realistically only other cakelandish servers will support this feature. Simply click on the icon to download an archive. The server will check the archived feed for additional archive links and continue showing that icon as long as there is more content to download.
 
-![Screenshot_20221226_173129](https://user-images.githubusercontent.com/33680184/209586602-f7401898-2648-4c15-a8c7-bbcb9c89a1c1.png)
+![Screenshot 2024-03-01 01-54-47](https://github.com/firecakes/cakelandish/assets/33680184/7463f1da-b2f0-4135-8d06-e9893172e7a5)
 
