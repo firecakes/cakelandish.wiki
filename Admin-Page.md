@@ -22,3 +22,5 @@ This feature makes an attempt to search through every post you have ever made, a
 
 ### Traffic Tracking
 If you set `ENABLE_TRAFFIC_LOGS=true` in the `.env` file, the server will start tracking accesses to HTML pages all over the site. The data will be updated and stored on the server every minute and processed when visiting this page. You will see three types of data: total accesses over time, most popular pages visited, and IPs most frequently using the site. You can even filter out IP addresses (your own IP address, for example), and change the data range in which to analyze the data.
+
+Do note that this tracking assumes the server is running as is, without anything sitting in front of it, such as a proxy or a load balancer. I did not test whether the IP address information will get lost in those cases. Please post an issue if this is a problem.
