@@ -31,14 +31,29 @@ Now run `./Cakelandish-linux-x86_64 code`. It will print out a large code for yo
 Paste the code you copied into the browser and then click on "Authenticate". The webpage should say "You are now authenticated". If so, congrats! You can now navigate back to the main web page and start making posts like normal.
 
 ### Keeping the Server Running After Logging Off
-The authentication will only be valid as long as the server is running. If the server has to restart, you will lose your authentication and have to redo the process. You may be disappointed to find out that once you leave your terminal, the server will probably die. Therefore, we need a better way to keep the server running even after you close the terminal.
+The authentication will only be valid as long as the server is running. If the server has to stop, you will lose your authentication and have to redo the process. Fortunately, there is a way to keep the server running and have it remember its authentication with your client if it crashes unexpectedly.
 
-For now you can use something like [this answer](https://askubuntu.com/a/220880). Or, something as simple as running this command:
-```
-nohup ./Cakelandish-linux-x86_64 &
-```
+Go to the [releases page](https://github.com/firecakes/cakelandish/releases) and under the drop down for Assets for any release past 0.11.0 you should find a set of keepalive executables you can download. Copy the link for the one you want to download (probably the Linux one), and then run the following in the top directory inside your Cakelandish directory, for example:
 
-Try closing your terminal and then seeing if your server is still running. Remember to authenticate yourself first!
+`wget https://github.com/firecakes/cakelandish/releases/download/0.11.0/keepalive-linux-x86_64`
+
+Give it permission to execute:
+
+`chmod +x keepalive-linux-x86_64`
+
+Finally, it expects a `Cakelandish` executable in the same directory in order to manage its process. We have `Cakelandish-linux-x86_64` instead, so let's change the name of it:
+
+`mv Cakelandish-linux-x86_64 Cakelandish`
+
+Now instead of running Cakelandish you will run keepalive and put it in the background! This will start Cakelandish in a special mode that allows authentication to continue functioning if it crashes, and it will start right back up again.
+
+`./keepalive-linux-x86_64 &`
+
+Press Ctrl + C to get the logs out of the way. Now Cakelandish should be a constantly running process! Just remember if you want to shut down Cakelandish you will have to kill the process of the keepalive program first, and then kill the Cakelandish process.
+
+You can run the same program with the same argument to generate a code to then authenticate yourself:
+
+`./Cakelandish code`
 
 ### Stopping the Server
 If your server is running in the background and you want to stop it, run this command: `ps -waux`. It will list all the processes running on the OS. Find the one in the list where you can see the command you ran, and note the PID (Process ID) number. Then kill it by running `kill -9 <PID>`
