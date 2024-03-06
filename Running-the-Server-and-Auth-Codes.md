@@ -47,9 +47,9 @@ Finally, it expects a `Cakelandish` executable in the same directory in order to
 
 Now instead of running Cakelandish you will run keepalive and put it in the background! This will start Cakelandish in a special mode that allows authentication to continue functioning if it crashes, and it will start right back up again.
 
-`./keepalive-linux-x86_64 &`
+`nohup ./keepalive-linux-x86_64 > output.txt &`
 
-Press Ctrl + C to get the logs out of the way. Now Cakelandish should be a constantly running process! Just remember if you want to shut down Cakelandish you will have to kill the process of the keepalive program first, and then kill the Cakelandish process.
+`nohup` will make it so the process will keep running when you log out of the machine. `> output.txt` sends all the logs it produces to that file. `&` puts the process in the background so you can run other things in the terminal. Now Cakelandish should be a constantly running process! Just remember if you want to shut down Cakelandish you will have to kill the process of the keepalive program first, and then kill the Cakelandish process.
 
 You can run the same program with the same argument to generate a code to then authenticate yourself:
 
