@@ -12,7 +12,11 @@ The important fields at the bottom left are the title and tags. Rename the title
 
 ## Uploading
 
+![Screen Shot 2024-09-19 at 01 01 49](https://github.com/user-attachments/assets/982b4c03-94e6-4791-b20c-6db5fddc44f2)
+
 You can also upload image, video, and audio files! When you upload a file the server generates the appropriate element for you in the text field that then renders the media. Multiple file selection is supported!!
+
+All files that are uploaded will remain in this post's folder, and also will appear in a list to the bottom left. If you accidentally delete the location of it in your HTML input you can simply click on one of the uploaded list items to inject the file back into the input! You may also delete each of the uploaded files.
 
 The server places your content in a temporary folder, and it will smartly redefine your file URLs to be correct once it's properly posted. This process does look at what domain you're using, so be aware that the linking will break if you decide to move your existing posts to a proper domain name, or if you change your domain name you're using.
 
