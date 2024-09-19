@@ -1,6 +1,6 @@
 On the main page, click on the "New Post" button to be taken to this webpage:
 
-![Screenshot 2024-03-01 00-57-27](https://github.com/firecakes/cakelandish/assets/33680184/a79eea8d-5483-4ed1-83ae-79266f3b156a)
+![Screen Shot 2024-09-19 at 00 17 21](https://github.com/user-attachments/assets/061dce8b-6ce0-4236-8160-784cdd0a3b43)
 
 ## Basics
 
