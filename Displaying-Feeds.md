@@ -3,7 +3,7 @@ Go to your main page and click on the "Add Feed" button. This is how you will su
 ### Adding a Feed
 Three fields are required. Firstly, you can name the feed you're about to add whatever you want. The important field is the URL. This is the location of the RSS or ATOM feed you want to subscribe to. Your local feed will be at `http://localhost:8000/feed.atom` by default.
 
-![Screenshot 2024-03-01 01-00-07](https://github.com/firecakes/cakelandish/assets/33680184/005eff98-6b85-47f8-a3df-2c328d4fa7e6)
+![Screen Shot 2024-09-19 at 00 25 29](https://github.com/user-attachments/assets/31437066-6a50-4a6c-901c-34be5305d72e)
 
 The left side of the post has your title, link to the original post, and your RSS content. The right section shows metadata such as the name of the source feed, what tags the post has, and the date posted.
 
