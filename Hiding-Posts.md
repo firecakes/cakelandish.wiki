@@ -1,5 +1,5 @@
-For some content, you may want to warn others in some way before they read it in their timeline. This is where the "nsfw" tag comes in. If you add this tag to your post, it will be hidden from view by other cakelandish readers unless they consent to viewing the content with a button. Clicking the button will reveal the post.
+For some content, you may want to warn others in some way before they read it in their timeline. This is where the "nsfw" tag comes in. If you add this tag to your post (it can be included on its own or as part of a phrase!), it will be hidden from view by other Cakelandish readers unless they consent to viewing the content with a button. Clicking the button will reveal the post.
 
-![Screenshot 2024-03-01 02-02-31](https://github.com/firecakes/cakelandish/assets/33680184/37223f80-d81f-4fae-af15-44aaf8d5b881)
+![Screen Shot 2024-09-19 at 01 23 13](https://github.com/user-attachments/assets/37cc5bec-9643-4389-8188-0d9dbb64f92d)
 
 The reasons for using this tag do not have to be for one specific reason. Any content that you initially want to hide from other people can benefit from this tag, such as explicit art, or showing injuries, or deeply personal stuff. Note that the title will still be viewable so that people can get some context before viewing the post, so it's highly recommended you make a good title describing the content. Also note that other RSS readers will probably not parse the tags and hide the content accordingly. This is purely a Cakelandish thing.
