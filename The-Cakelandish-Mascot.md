@@ -2,7 +2,7 @@
 
 ![curssor-ref](https://github.com/firecakes/cakelandish/assets/33680184/7e0030b7-acd2-458b-a5b5-d3ed1ea01de0)
 
-Curssor is the mascot for the Cakelandish project, appearing in various locations on the available webpages. His species is a Skiltaire and is of the aquatic variety, with some minor mutations. [Skiltaire](https://web.archive.org/web/20050212075102/https://skiltaire.net/) are an [open species](https://www.youtube.com/watch?v=LH50voVpelg) of Sysable (rest in peace).
+Curssor is the mascot for the Cakelandish project, appearing in various locations on the available webpages. His species is a Skiltaire and is of the aquatic variety, with some minor mutations. [Skiltaire](https://web.archive.org/web/20050212075102/https://skiltaire.net/) are an [open species](https://www.youtube.com/watch?v=LH50voVpelg) of Sy Sable (rest in peace).
 
 ## Appearance
 Curssor is an otter-shaped creature with short ears, a wide snout, and webbed paws. He has a dark blue belly whose coloring starts under the neck and ends where the tail starts. His irises are the same color, and his "pupils" can be depicted as either white or black (the white is actually just reflected light but can be artistically used as pupils). The paws and single stripe that starts from his forehead and ends at the tip of the tail is brown. The most standout feature is the two long antennae sprouting out the top of his head, straighter in nature with a single bend, and with a series of tiny barbs facing forward. 
