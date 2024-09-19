@@ -19,12 +19,14 @@ If you see this page, congrats! This is the view a non-authenticated user would 
 You may be surprised (or relieved) to see that you cannot just start posting content like you could when running locally. This is because now your server is publicly accessible to everyone in the world, and now requires you to authenticate yourself before you can use it. You do not want anybody to also use your server to make posts on your behalf.
 
 ### Auth Codes
-The server needs proof that you own the server in order to use it. It does this by requiring you to log into the virtual machine and run a special command to generate an auth code.
+The server needs proof that you own the server in order to use it. It does this by requiring you to log into the virtual machine and run a special command to enable authentication for a brief period of time.
+
+When JWT is enabled, the server will default to using OTP style authentication. This means you will need a phone or some authenticator app such as Google Authenticator to scan the QR code that appears in the terminal where you ran Cakelandish. If you do not want to use this method of authentication you may fall back to simple code-based authentication by adding this in your `.env` file: `USE_BASIC_AUTH_CODE=true`
 
 First, keep the server running in the background so that you can run other processes. This is done by adding `&` at the end of a command:
 `./Cakelandish-linux-x86_64 &`. Press Ctrl + C to stop printing the server logs on your terminal.
 
-Now run `./Cakelandish-linux-x86_64 code`. It will print out a large code for you to insert into the login webpage. The server needs to keep running in the background while you put the auth code in, or this will not work. Copy the large auth code and then navigate to `https://<your domain>/login.html`
+Now run `./Cakelandish-linux-x86_64 code`. If `USE_BASIC_AUTH_CODE=true` it will print out a large code for you to insert into the login webpage. Otherwise, it will simply allow login attempts. This is where you would then go to your authenticator app and type down the code for Cakelandish into the login field. The server needs to keep running in the background while you put the auth code in, or this will not work. Copy the large auth code and then navigate to `https://<your domain>/login.html`
 
 ![Screenshot_20221222_125102](https://user-images.githubusercontent.com/33680184/209195874-547f4c0a-4999-44f6-a1bb-d7111f36bd50.png)
 
@@ -35,7 +37,7 @@ The authentication will only be valid as long as the server is running. If the s
 
 Go to the [releases page](https://github.com/firecakes/cakelandish/releases) and under the drop down for Assets for any release past 0.11.0 you should find a set of keepalive executables you can download. Copy the link for the one you want to download (probably the Linux one), and then run the following in the top directory inside your Cakelandish directory, for example:
 
-`wget https://github.com/firecakes/cakelandish/releases/download/0.11.0/keepalive-linux-x86_64`
+`wget https://github.com/firecakes/cakelandish/releases/download/<VERSION>/keepalive-linux-x86_64`
 
 Give it permission to execute:
 
@@ -47,9 +49,9 @@ Finally, it expects a `Cakelandish` executable in the same directory in order to
 
 Now instead of running Cakelandish you will run keepalive and put it in the background! This will start Cakelandish in a special mode that allows authentication to continue functioning if it crashes, and it will start right back up again.
 
-`nohup ./keepalive-linux-x86_64 > output.txt &`
+`nohup ./keepalive-linux-x86_64 | grep -v std &`
 
-`nohup` will make it so the process will keep running when you log out of the machine. `> output.txt` sends all the logs it produces to that file. `&` puts the process in the background so you can run other things in the terminal. Now Cakelandish should be a constantly running process! Just remember if you want to shut down Cakelandish you will have to kill the process of the keepalive program first, and then kill the Cakelandish process.
+`nohup` will make it so the process will keep running when you log out of the machine. `| grep -v std` pipes all the logs it produces to standard out, which is your terminal in this case. `&` puts the process in the background so you can run other things in the terminal. Now Cakelandish should be a constantly running process! Just remember if you want to shut down Cakelandish you will have to kill the process of the keepalive program first, and then kill the Cakelandish process.
 
 You can run the same program with the same argument to generate a code to then authenticate yourself:
 
