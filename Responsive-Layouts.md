@@ -1,8 +1,8 @@
-This server supports mobile devices. Isn't that neat? It will adjust its content to fit whatever resolution your device has. For small enough screens, it will split its content into two parts, and only one of the parts will be shown at a time. When this happens, a button appears at the top which will allow you to swap to the other view.
+This server supports mobile devices, and just about any aspect ratio reasonable. Isn't that neat? It will adjust its content to fit whatever resolution your device has. For small enough screens, it will split its content into two parts, and only one of the parts will be shown at a time. When this happens, a button appears at the top which will allow you to swap to the other view.
 
 ### Main Page
-![Screenshot_20230112-010521](https://user-images.githubusercontent.com/33680184/211991317-6953a834-4842-465b-b2b9-0b6d8d2260f7.png)
-![Screenshot_20230112-010748](https://user-images.githubusercontent.com/33680184/211991480-b62d46ac-6f2f-4805-8fd0-6f588a42f539.png)
+![Screen Shot 2024-09-19 at 01 27 53](https://github.com/user-attachments/assets/ee37831b-63fc-43eb-afcf-6c4c0cde3ff3)
+![Screen Shot 2024-09-19 at 01 27 55](https://github.com/user-attachments/assets/cf54380f-7c34-4ee4-9b46-7231a5e35f18)
 
 ### Create Post Page
 ![Screenshot_20230112-010658](https://user-images.githubusercontent.com/33680184/211991489-8c385908-064e-4de3-bdd4-aa7f86a3f4fa.png)
