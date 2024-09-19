@@ -16,7 +16,8 @@ This server supports mobile devices, and just about any aspect ratio reasonable.
 ![Screen Shot 2024-09-19 at 18 19 22](https://github.com/user-attachments/assets/63f7629d-29a4-4c39-8a8d-374bcc5049b9)
 
 ### Admin Page
-![Screen Shot 2024-09-19 at 18 28 29](https://github.com/user-attachments/assets/80572eb9-5663-4ea1-896c-9a3a7dd96597)
+![Screen Shot 2024-09-19 at 18 42 26](https://github.com/user-attachments/assets/03a50031-3f88-4c85-a588-91f8223fe142)
+
 
 ### Login Page
 ![Screen Shot 2024-09-19 at 18 28 59](https://github.com/user-attachments/assets/fe38faa9-908d-4c6b-9add-7338319c3931)
