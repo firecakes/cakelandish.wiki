@@ -16,4 +16,4 @@ You can also upload image, video, and audio files! When you upload a file the se
 
 The server places your content in a temporary folder, and it will smartly redefine your file URLs to be correct once it's properly posted. This process does look at what domain you're using, so be aware that the linking will break if you decide to move your existing posts to a proper domain name, or if you change your domain name you're using.
 
-Once you're done, click on "Submit Post" and the server will create a post!
+Once you're done, click on "Publish Post" and the server will create a post!
