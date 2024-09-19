@@ -5,18 +5,23 @@ This server supports mobile devices, and just about any aspect ratio reasonable.
 ![Screen Shot 2024-09-19 at 01 30 24](https://github.com/user-attachments/assets/7d037d19-c8b6-465a-85e8-3f7af60fa00b)
 
 ### Create Post Page
-![Screenshot_20230112-010658](https://user-images.githubusercontent.com/33680184/211991489-8c385908-064e-4de3-bdd4-aa7f86a3f4fa.png)
-![Screenshot_20230112-010701](https://user-images.githubusercontent.com/33680184/211991493-b246a4c4-673a-4376-9c14-55aff3c9c929.png)
+![Screen Shot 2024-09-19 at 18 12 03](https://github.com/user-attachments/assets/f65d2a48-702c-4e0b-b835-22b7885960ba)
+![Screen Shot 2024-09-19 at 18 15 35](https://github.com/user-attachments/assets/8949bd31-1165-4de0-a727-01c392ffb1f5)
 
 ### Post List Page
-![Screenshot_20230112-010753](https://user-images.githubusercontent.com/33680184/211991498-5d02ba31-30ff-4063-a4b2-444f6b6b40bc.png)
+![Screen Shot 2024-09-19 at 18 16 10](https://github.com/user-attachments/assets/fee124c4-3b83-4f10-a985-ee9f1f666df8)
 
 ### Post Layout Page
-![Screenshot_20230112-010800](https://user-images.githubusercontent.com/33680184/211991503-44b1d757-5159-4236-9ab5-5e627e3da52c.png)
-![Screenshot_20230112-011457](https://user-images.githubusercontent.com/33680184/211991845-87f13c53-e685-4fc2-80c0-453070b8a86a.png)
+![Screen Shot 2024-09-19 at 18 19 19](https://github.com/user-attachments/assets/b48c5e95-17f2-4918-9bca-0541f1bef1a1)
+![Screen Shot 2024-09-19 at 18 19 22](https://github.com/user-attachments/assets/63f7629d-29a4-4c39-8a8d-374bcc5049b9)
 
 ### Admin Page
-![Screenshot_20230112-010811](https://user-images.githubusercontent.com/33680184/211991508-0d24f301-606c-4444-bb6b-4b63a04aba40.png)
+![Screen Shot 2024-09-19 at 18 28 29](https://github.com/user-attachments/assets/80572eb9-5663-4ea1-896c-9a3a7dd96597)
 
 ### Login Page
-![Screenshot_20230112-010819](https://user-images.githubusercontent.com/33680184/211991519-0e7907e1-3045-410c-a2e7-4f144dc2428b.png)
+![Screen Shot 2024-09-19 at 18 28 59](https://github.com/user-attachments/assets/fe38faa9-908d-4c6b-9add-7338319c3931)
+
+### Custom Pages and Files
+![Screen Shot 2024-09-19 at 18 29 31](https://github.com/user-attachments/assets/76834dbd-7bc4-44d8-80fb-97bd1dfe5791)
+
+
