@@ -25,7 +25,7 @@ Be careful about deleting directories, because when you delete a directory, ever
 ### Editing Critical Files
 Okay, I guess I should talk about the scary looking red text with the checkbox next to it. As you may have guessed by now, the static folder already has a lot of important files in it to allow you to, well, see all these webpages and use the server API. Yes, this folder even includes the very page you are viewing this page on!
 
-![Screenshot 2024-03-01 01-36-03](https://github.com/firecakes/cakelandish/assets/33680184/36af44f3-17b0-4e78-8de0-1b970382c4f5)
+![Screen Shot 2024-09-19 at 01 10 56](https://github.com/user-attachments/assets/cde42044-d4d6-4dac-a66a-2de32430d25d)
 
 All of these files are automatically marked by the server as important to the project's functionality. If you accidentally delete one of these files, you may wipe out an image a web page uses, or the styling of everything, or even worse, a page that lets you use the project at all! Even if you export your data out before messing with all the files, if you delete the admin.html file for example, you just lost the ability to import your data back and undo your mistake! So yes, do not mess with these files unless you really know what you're doing.
 
@@ -33,6 +33,5 @@ The reason you are allowed to edit them anyway is because personalizing your web
 
 There are only a few restrictions, and that is you are not allowed to edit the following folders:
 - archive: Feed files are generated here that match the content of all your posts. Manual edits and deletions are pointless.
-- lib: Very very important files used for basic functionality of the web pages.
 - posts: All of your posts are in here and you can already edit and manage them through other means.
 - tmp: The server puts files here sometimes for operations, such as when you are making a post but it is not ready to be published yet.
