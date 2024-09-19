@@ -2,7 +2,7 @@ Welcome to the Cakelandish wiki. Learn everything you need to know here to use t
 
 Content will be ordered by how essential it is to learn to use the project. More nuanced and advanced topics will be covered later.
 
-![Screenshot 2024-03-01 00-20-57](https://github.com/firecakes/cakelandish/assets/33680184/bdd75bc5-365b-4a20-a298-7fe1f82e9974)
+![Screen Shot 2024-09-19 at 00 11 29](https://github.com/user-attachments/assets/d46c6b4b-f53f-4210-add9-6591b5443679)
 
 ### The Essentials
 You must know these things before hosting this project on your own server and using it. 
