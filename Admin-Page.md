@@ -1,6 +1,6 @@
 While on the main page, click on the Admin Tools button, and you'll be taken to the `/admin.html` page!
 
-![Screen Shot 2024-09-19 at 01 19 02](https://github.com/user-attachments/assets/7f60ee33-c19c-422d-9ee9-045409c3998d)
+![Screen Shot 2025-07-13 at 15 30 54](https://github.com/user-attachments/assets/59a38665-ceb7-4d41-af01-ddde816c1ac1)
 
 ## Exporting and Importing Data
 
@@ -24,3 +24,10 @@ This feature makes an attempt to search through every post you have ever made, a
 If you set `ENABLE_TRAFFIC_LOGS=true` in the `.env` file, the server will start tracking accesses to HTML pages all over the site. The data will be updated and stored on the server every minute and processed when visiting this page. You will see three types of data: total accesses over time, most popular pages visited, and IPs most frequently using the site. You can even filter out IP addresses (your own IP address, for example), and change the data range in which to analyze the data.
 
 Do note that this tracking assumes the server is running as is, without anything sitting in front of it, such as a proxy or a load balancer. There are environment variables made to preserve IP information behind proxies.
+
+### IP Blacklisting
+When you have traffic enabled, you may see some unruly clients from across the world accessing strange URLs on your site, or perhaps causing a lot of excessive load on your server. The tools on the page should be enough to help you identify IPs that are solely there to try and hack your site, but it may also be helpful to view the raw traffic.json file stored on the server. 
+
+You may search for a specific IP or a common route clients try to abuse by using the `grep` command. For example, this server does not use PHP at all, and yet clients will try to access routes commonly exploitable to servers using PHP. This command will show clients trying to hit anything related to that: `grep -r "php" traffic.json`
+
+If you do decide that an IP must be permanently banned, add it to the IP blacklist field. This should be considered a serious operation and you should make absolutely sure that this is NOT a legitimate client interested in your website. Also, if you see a lot of traffic from one IP and don't realize it's your own IP and you ban it, guess what, you just prevented yourself from ever accessing your server again without manually editing the database.json file. So yeah, be careful.
