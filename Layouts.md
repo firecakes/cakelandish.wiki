@@ -21,5 +21,5 @@ There is more than just `%%%content%%%`! Posts come with all sorts of metadata, 
 - `%%%replyPostIdUrl%%%` - A string that is the ID of the post inside the feed this post replied to.
 - `%%%link%%%` - A URL that points to your website's root.
 - `%%%description%%%` - A description of the post you provide within OGP metadata.
-- `%%%media%%%` - A list of <meta> HTML injected media metadata that is meant to go in your HTML's <head> tag. You provide this within OGP metadata.
+- `%%%media%%%` - A list of `<meta>` HTML injected media metadata that is meant to go in your HTML's `<head>` tag. You provide this within OGP metadata.
 
