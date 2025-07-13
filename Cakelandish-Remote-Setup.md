@@ -1,4 +1,4 @@
-Once you are logged into your virtual machine, you are ready to begin setup of the cakelandish server. You will need to use terminal commands to get around.
+Once you are logged into your virtual machine, you are ready to begin setup of the Cakelandish server. You will need to use terminal commands to get around.
 
 ### Learn You Some Commands
 I'm assuming you are using an Ubuntu machine. First, run `apt-get update` in the console to update the OS's packages. Generally that's a good idea.
