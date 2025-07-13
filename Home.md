@@ -2,7 +2,7 @@ Welcome to the Cakelandish wiki. Learn everything you need to know here to use t
 
 Content will be ordered by how essential it is to learn to use the project. More nuanced and advanced topics will be covered later.
 
-<img width="1280" height="960" alt="Screen Shot 2025-07-13 at 13 58 30" src="https://github.com/user-attachments/assets/2eda7726-4570-4969-93d5-1057ec17d8d7" />
+![Screen Shot 2024-09-19 at 00 16 32](https://github.com/user-attachments/assets/2eda7726-4570-4969-93d5-1057ec17d8d7)
 
 ### The Essentials
 You must know these things before hosting this project on your own server and using it. 
