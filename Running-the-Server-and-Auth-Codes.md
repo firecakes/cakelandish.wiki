@@ -12,7 +12,7 @@ HTTPS_KEY_LOCATION=/etc/letsencrypt/live/mydomain.com/privkey.pem
 
 The server will read your certificate and key files and automatically be setup for HTTPS connections. Port 443 is the default port for HTTPS connections so you will not need to specify the port when you connect through your domain. Now, run the server and point your browser to your domain. If everything is working correctly, you should see the following:
 
-![Screenshot_20230112_005010](https://user-images.githubusercontent.com/33680184/211987939-3305c502-1c45-4096-91b0-b3b0392534d6.png)
+![Screenshot_20230112_005010](https://github.com/user-attachments/assets/63d1dbc1-608a-4e80-b6c3-28407e2c5439)
 
 If you see this page, congrats! This is the view a non-authenticated user would see when visiting your site. Any posts are indexed here for viewing and do not require an RSS reader to see.
 
@@ -28,7 +28,9 @@ First, keep the server running in the background so that you can run other proce
 
 Now run `./Cakelandish-linux-x86_64 code`. If `USE_BASIC_AUTH_CODE=true` it will print out a large code for you to insert into the login webpage. Otherwise, it will simply allow login attempts. This is where you would then go to your authenticator app and type down the code for Cakelandish into the login field. The server needs to keep running in the background while you put the auth code in, or this will not work. Copy the large auth code and then navigate to `https://<your domain>/login.html`
 
-![Screenshot_20221222_125102](https://user-images.githubusercontent.com/33680184/209195874-547f4c0a-4999-44f6-a1bb-d7111f36bd50.png)
+![Screenshot_20221222_125102](https://github.com/user-attachments/assets/99010649-2156-4f3c-a7f7-cf333483d247)
+
+
 
 Paste the code you copied into the browser and then click on "Authenticate". The webpage should say "You are now authenticated". If so, congrats! You can now navigate back to the main web page and start making posts like normal.
 
@@ -61,4 +63,4 @@ You can run the same program with the same argument to generate a code to then a
 If your server is running in the background and you want to stop it, run this command: `ps -waux`. It will list all the processes running on the OS. Find the one in the list where you can see the command you ran, and note the PID (Process ID) number. Then kill it by running `kill -9 <PID>`
 
 ### Upgrading the Server
-Let's say a new release comes out. How do you keep your current data and pull in the new changes? The easiest way to do this is if you have Git installed, because then you can run `git pull` to receive the new changes from the master branch. For the executable, simply download the new executable for your OS and then replace the old one you had in your directory with the new one. Pulling in the other changes through git covers things like new HTML and front-end JS that the executable does not bundle.
+Let's say a new release comes out. How do you keep your current data and pull in the new changes? The easiest way to do this is if you have Git installed, because then you can run `git pull` to receive the new changes from the master branch. For the executable, simply download the new executable for your OS and then replace the old one you had in your directory with the new one. Pulling in the other changes through git covers things like new HTML and front-end JS that the executable does not bundle. If you are not using Git I recommend going to the admin page, exporting your data and downloading the export. You may redownload the project in another location, copy the .env file over to the new project location, and after logging in again you may import back in the data using the bundle you just downloaded.
