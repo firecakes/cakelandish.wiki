@@ -7,7 +7,7 @@ The RSS reader limits what type of HTML is allowed to be rendered to a reader. I
 
 ### How to Use
 
-![Screen Shot 2024-09-19 at 01 13 58](https://github.com/user-attachments/assets/671bd01d-ccdd-4e57-bf32-6fa0c1656de0)
+![Screen Shot 2025-07-13 at 15 26 50](https://github.com/user-attachments/assets/45daf0b7-2c5d-49e4-adae-95465762e8c2)
 
 When making a new post, click on the Toggle RSS Override button. This brings up a new text edit window under the first one. The top window now is the content saved on your web server, and the bottom window is the content saved on your feed. Disable this by clicking the button again. Any future changes while this feature is disabled will make sure the content on your RSS post and the web server match.
 
