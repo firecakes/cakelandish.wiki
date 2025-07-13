@@ -10,7 +10,7 @@ Certbot is a really nice tool that will help you get an SSL certificate for your
 
 You can either [Go to the website's instructions](https://certbot.eff.org/instructions?ws=webproduct&os=ubuntufocal) or just follow these steps.
 
-Run the following commands:
+Run the following commands if you are using Ubuntu:
 ```
 sudo snap install core 
 sudo snap refresh core 
