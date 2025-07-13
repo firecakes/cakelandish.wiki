@@ -1,5 +1,7 @@
-For some content, you may want to warn others in some way before they read it in their timeline. This is where the "nsfw" tag comes in. If you add this tag to your post (it can be included on its own or as part of a phrase!), it will be hidden from view by other Cakelandish readers unless they consent to viewing the content with a button. Clicking the button will reveal the post.
+### Hiding Posts with Tags
 
-![Screen Shot 2024-09-19 at 01 23 13](https://github.com/user-attachments/assets/37cc5bec-9643-4389-8188-0d9dbb64f92d)
+Sometimes you subscribe to RSS feeds which has content you'd rather not accidentally reveal in public, or perhaps you'd rather hide them initially for your own reasons. Cakelandish lets you hide posts matching a tag you specify, or completely remove it from view!
 
-The reasons for using this tag do not have to be for one specific reason. Any content that you initially want to hide from other people can benefit from this tag, such as explicit art, or showing injuries, or deeply personal stuff. Note that the title will still be viewable so that people can get some context before viewing the post, so it's highly recommended you make a good title describing the content. Also note that other RSS readers will probably not parse the tags and hide the content accordingly. This is purely a Cakelandish thing.
+![Screen Shot 2025-07-13 at 15 44 15](https://github.com/user-attachments/assets/7b8bd3aa-99b4-4d95-96b4-03aa2d94e6f6)
+
+If you click on the "Hidden Tags" button in the front page, you can input a tag you want to hide under Hidden Tags, or block completely under Blacklisted tags. If that tag is present in a post, it will display a button warning that you must press before the contents are shown. If you edit either tag list, you must refresh the page for the changes to take effect.
