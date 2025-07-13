@@ -9,7 +9,6 @@ You must know these things before hosting this project on your own server and us
 - [Getting Started](https://github.com/firecakes/cakelandish/wiki/Getting-Started)
 - [Making Your First Post](https://github.com/firecakes/cakelandish/wiki/Making-Your-First-Post)
 - [Displaying Feeds](https://github.com/firecakes/cakelandish/wiki/Displaying-Feeds)
-- [Feed Replies](https://github.com/firecakes/cakelandish/wiki/Feed-Replies)
 - [Managing Posts](https://github.com/firecakes/cakelandish/wiki/Managing-Posts)
 - [Searching Posts](https://github.com/firecakes/cakelandish/wiki/Searching-Posts)
 
@@ -25,6 +24,7 @@ Learn how to get your own domain and SSL certificate and securely set your serve
 ### Advanced Topics and Nuances
 Read these if you want a deeper understanding of the project and the philosophy behind it. No holding back.
 - [What is RSS?](https://github.com/firecakes/cakelandish/wiki/What-is-RSS%3F)
+- [Feed Replies](https://github.com/firecakes/cakelandish/wiki/Feed-Replies)
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
 - [Custom Pages and Files](https://github.com/firecakes/cakelandish/wiki/Custom-Pages-and-Files)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
