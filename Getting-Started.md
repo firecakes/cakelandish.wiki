@@ -16,6 +16,7 @@ Once downloaded, unzip the contents out and move your Cakelandish executable fil
 ```
 Starting server
 Initializing database...
+No database.json found in root directory. Initializing new file.
 Database ready. Generating feeds...
 Feeds ready. Synchronizing database with static contents...
 Synchronization complete. Cakelandish ready for use!
@@ -24,6 +25,6 @@ Synchronization complete. Cakelandish ready for use!
 ## The Server is Running
 Once it's running, open your browser and go to `http://localhost:8000`. You should see the following webpage:
 
-![Screen Shot 2024-09-19 at 00 16 32](https://github.com/user-attachments/assets/e94e1529-9e04-4239-9b61-801bf56ee9df)
+![Screen Shot 2024-09-19 at 00 16 32](https://github.com/user-attachments/assets/6deb628f-6f91-4817-b7f2-5ead7be5a871)
 
 You're ready to test out the project's features!
