@@ -26,6 +26,7 @@ Read these if you want a deeper understanding of the project and the philosophy 
 - [What is RSS?](https://github.com/firecakes/cakelandish/wiki/What-is-RSS%3F)
 - [Feed Replies](https://github.com/firecakes/cakelandish/wiki/Feed-Replies)
 - [Layouts](https://github.com/firecakes/cakelandish/wiki/Layouts)
+- [OGP Metadata and Embedded Media](https://github.com/firecakes/cakelandish/wiki/OGP-Metadata-and-Embedded-Media)
 - [Custom Pages and Files](https://github.com/firecakes/cakelandish/wiki/Custom-Pages-and-Files)
 - [RSS Overriding](https://github.com/firecakes/cakelandish/wiki/RSS-Overriding)
 - [Feed Archiving](https://github.com/firecakes/cakelandish/wiki/Feed-Archiving)
