@@ -39,6 +39,7 @@ Here are all the following configuration options available to you. It's a lot!
 - RATE_LIMIT_MAX: The maximum number of requests allowed in the rate limit window. Defaults to 500 requests.
 - RATE_LIMIT_EXPIRE: For cleaning up client data in rate limiting algorithm. Defaults to 1 day for each IP.
 - RATE_LIMIT_DURATION: How long to ban clients who surpass the max rate limit. Defaults to 1 hour.
+- POSTS_PER_PAGE: Enables pagination if greater than 0 by showing this number of posts at a time on the unauthenticated home page. Defaults to 0.
 
 You can add the configurations for TITLE, SUBTITLE, AUTHOR, CONTRIBUTORS, CATEGORIES now or later. The other options will be configured after you get your SSL certificate and key.
 
